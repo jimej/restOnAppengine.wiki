@@ -1,6 +1,6 @@
 Welcome to the restOnAppengine wiki!
 
-The jaxb object is Restaurant:
+The jaxb object is Restaurant (no need for immutability as only read is involved):
 
 https://github.com/jimej/restOnAppengine/blob/master/src/com/rest/appengine/common/Restaurant.java
 
